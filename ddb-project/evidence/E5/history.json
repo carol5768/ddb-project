@@ -1,0 +1,65 @@
+[
+ {
+  "txn_id": "T1",
+  "client": "c1",
+  "key": "x",
+  "kind": "write",
+  "value": "a",
+  "invoke": 0.0,
+  "return_time": 0.01
+ },
+ {
+  "txn_id": "T1",
+  "client": "c1",
+  "key": "x",
+  "kind": "read",
+  "value": "a",
+  "invoke": 0.02,
+  "return_time": 0.03
+ },
+ {
+  "txn_id": "T2",
+  "client": "c2",
+  "key": "x",
+  "kind": "write",
+  "value": "b",
+  "invoke": 0.04,
+  "return_time": 0.05
+ },
+ {
+  "txn_id": "T2",
+  "client": "c2",
+  "key": "x",
+  "kind": "read",
+  "value": "b",
+  "invoke": 0.06,
+  "return_time": 0.07
+ },
+ {
+  "txn_id": "T1",
+  "client": "c1",
+  "key": "x",
+  "kind": "write",
+  "value": "a",
+  "invoke": 0.0,
+  "return_time": 0.01
+ },
+ {
+  "txn_id": "T2",
+  "client": "c2",
+  "key": "x",
+  "kind": "write",
+  "value": "b",
+  "invoke": 0.02,
+  "return_time": 0.03
+ },
+ {
+  "txn_id": "T3",
+  "client": "c3",
+  "key": "x",
+  "kind": "read",
+  "value": "a",
+  "invoke": 0.04,
+  "return_time": 0.05
+ }
+]
